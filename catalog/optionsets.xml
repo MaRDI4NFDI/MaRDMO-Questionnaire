@@ -1636,9 +1636,54 @@
 		<provider_key/>
 		<options>
 			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/doi" order="0"/>
+			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/arxiv-id" order="1"/>
+			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/zbmath-de-number" order="2"/>
+			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/zbmath-zbl-number" order="3"/>
 		</options>
 		<conditions/>
 	</optionset>
+	<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/arxiv-id">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<uri_path>arxiv-id</uri_path>
+		<dc:comment/>
+		<text lang="en">arXiv ID</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">arXiv-ID</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input>text</additional_input>
+	</option>
+	<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/zbmath-de-number">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<uri_path>zbmath-de-number</uri_path>
+		<dc:comment/>
+		<text lang="en">zbMATH DE number</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">zbMATH-DE-Nummer</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input>text</additional_input>
+	</option>
+	<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/zbmath-zbl-number">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<uri_path>zbmath-zbl-number</uri_path>
+		<dc:comment/>
+		<text lang="en">zbMATH Zbl number</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">zbMATH-Zbl-Nummer</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input>text</additional_input>
+	</option>
 	<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-kind-relatant-without-creation">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
 		<uri_path>quantity-kind-relatant-without-creation</uri_path>
