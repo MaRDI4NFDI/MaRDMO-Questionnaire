@@ -398,12 +398,12 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/model-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;The assumptions apply to all models of this row.&lt;/summary&gt;&lt;p&gt;If different models need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="en">Assumption to reduce the general mathematical model to its specialized form(s).</text>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all models of this row. If different models need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Die Annahmen gelten für alle Modelle dieser Zeile.&lt;/summary&gt;&lt;p&gt;Brauchen verschiedene Modelle verschiedene Annahmen, geben Sie jedem eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="de">Annahme zur Reduzierung des allgemeinen mathematischen Modells auf seine spezielle(n) Form(en).</text>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Modelle dieser Zeile. Brauchen verschiedene Modelle verschiedene Annahmen, geben Sie jedem eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
 		<default_option/>
@@ -419,6 +419,8 @@
 			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/formulation-relatant-with-creation"/>
 		</optionsets>
 		<conditions>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/model-approximates"/>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/model-approximated-by"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/model-specializes"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/model-specialized-by"/>
 		</conditions>
@@ -742,12 +744,12 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/task/task-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;The assumptions apply to all tasks of this row.&lt;/summary&gt;&lt;p&gt;If different tasks need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="en">Assumption to reduce the general computational task to its specialized form(s).</text>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all tasks of this row. If different tasks need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Die Annahmen gelten für alle Aufgaben dieser Zeile.&lt;/summary&gt;&lt;p&gt;Brauchen verschiedene Aufgaben verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="de">Annahme zur Reduzierung der allgemeinen Berechnungsaufgabe auf ihre spezielle(n) Form(en).</text>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Aufgaben dieser Zeile. Brauchen verschiedene Aufgaben verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
 		<default_option/>
@@ -763,6 +765,8 @@
 			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/formulation-relatant-with-creation"/>
 		</optionsets>
 		<conditions>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/task-approximates"/>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/task-approximated-by"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/task-specializes"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/task-specialized-by"/>
 		</conditions>
@@ -1037,12 +1041,12 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/formulation-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;The assumptions apply to all formulas of this row.&lt;/summary&gt;&lt;p&gt;If different formulas need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="en">Assumption to reduce the general formula to its specialized form(s).</text>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all formulas of this row. If different formulas need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Die Annahmen gelten für alle Formeln dieser Zeile.&lt;/summary&gt;&lt;p&gt;Brauchen verschiedene Formeln verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
-		<text lang="de">Annahme zur Reduzierung der allgemeinen Formel auf ihre spezielle(n) Form(en).</text>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Formeln dieser Zeile. Brauchen verschiedene Formeln verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
 		<default_option/>
@@ -1058,6 +1062,8 @@
 			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/formulation-relatant-with-creation"/>
 		</optionsets>
 		<conditions>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/formulation-approximates"/>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/formulation-approximated-by"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/formulation-specializes"/>
 			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/formulation-specialized-by"/>
 		</conditions>
