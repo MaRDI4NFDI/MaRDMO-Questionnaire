@@ -34,6 +34,12 @@ jobs:
       - name: Check the catalog files
         run: python ci/check_catalog.py catalog
 
+      # The citation metadata Zenodo takes the authors of a release from
+      - name: Check CITATION.cff
+        run: |
+          pip install cffconvert
+          cffconvert --validate
+
       # ci/series.json and the README name the same series (MaRDMO-Plugin#294)
       - name: Check the series
         run: python ci/check_series.py
