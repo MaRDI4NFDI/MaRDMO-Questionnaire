@@ -32,12 +32,15 @@ This repository contains the questionnaire for the [MaRDMO-Plugin](https://githu
 
 Check out the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) for further information.  
 
+MaRDMO-Questionnaire 2.5.x works with MaRDMO 0.8.x: every release of the one with every release of the other (the series are named in `ci/series.json`; see the plugin's release documentation for the rule).
+
 ## Checks
 
-Every push and pull request runs two checks (`.github/workflows/checks.yml`):
+Every push and pull request runs two checks, a merge into `main` a third (`.github/workflows/checks.yml`):
 
 - **Catalog files** (`ci/check_catalog.py`): all files are well-formed XML; every referenced element (attribute, option set, option, question, question set, page, section, catalog, condition) is defined; no element is defined twice in a file or differently in two files (RDMO imports one element per URI, the file imported last would win); every widget type is known to the latest RDMO release; every text is given in English and German.
-- **MaRDMO tests**: the tests of the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) with this questionnaire, which also import it into RDMO. The plugin branch is the one with the same name as this branch, else the one of the integration branch (e.g. `0.8.0`) this branch is based on, else `main`.
+- **MaRDMO tests**: the tests of the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) with this questionnaire, which also import it into RDMO. The plugin branch is the one with the same name as this branch, else the one of the integration branch (e.g. `0.8.0`) this branch is based on, else `main`; instead of `main`, the plugin's integration branch of the MaRDMO series in `ci/series.json` while the plugin's `main` is still of another series. The series of the plugin must be this questionnaire's (`ci/check_series.py`).
+- **MaRDMO releases** (after a merge into `main`): the tests of every MaRDMO release of the series in `ci/series.json` with this questionnaire.
 
 To check the catalog files locally (needs RDMO, `pip install rdmo`):
 
