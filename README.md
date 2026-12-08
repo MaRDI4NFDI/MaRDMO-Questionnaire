@@ -1,7 +1,7 @@
 # MaRDMO-Questionnaire
 
 <p align="center">
-  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/actions/workflows/checks.yml?query=branch%3Amain"><img alt="Checks" src="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/actions/workflows/checks.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/actions/workflows/checks.yml?query=branch%3Amain"><img alt="checks" src="https://img.shields.io/github/actions/workflow/status/MaRDI4NFDI/MaRDMO-Questionnaire/checks.yml?branch=main&label=checks"></a>
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin"><img alt="MaRDMO plugin" src="https://img.shields.io/pypi/v/MaRDMO?label=MaRDMO%20plugin"></a>
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/blob/main/LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
