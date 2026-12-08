@@ -25,6 +25,7 @@ This repository contains the questionnaire for the [MaRDMO-Plugin](https://githu
 ├── ci
 │   └── check_catalog.py - Checks of the catalog files
 │ 
+├── CITATION.cff - Citation metadata (GitHub, Zenodo)
 └── LICENSE.md 
 ```
 
@@ -47,3 +48,7 @@ To check the catalog files locally (needs RDMO, `pip install rdmo`):
 ```bash
 python ci/check_catalog.py catalog
 ```
+
+## Citation
+
+Please cite the MaRDMO-Questionnaire with its Zenodo DOI [10.5281/zenodo.13760749](https://doi.org/10.5281/zenodo.13760749), which always points to the latest release; the citation metadata are in [`CITATION.cff`](CITATION.cff) (GitHub: "Cite this repository").
