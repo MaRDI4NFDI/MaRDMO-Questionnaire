@@ -38,11 +38,11 @@
 		<is_collection>False</is_collection>
 		<title lang="en">Welcome to the basic MathModDB interview</title>
 		<short_title lang="en">Introduction</short_title>
-		<help lang="en">&lt;p&gt;This interview documents the essentials of mathematical models with selected parts of the &lt;a href="https://mardi4nfdi.github.io/MathModDB/" target="_blank"&gt;MathModDB ontology&lt;/a&gt;, so that they can be found and reused on the &lt;a href="https://portal.mardi4nfdi.de/" target="_blank"&gt;MaRDI Portal&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can document a model from scratch, or start from one that is already on the MaRDI Portal and add what is missing, for example a research problem it models or a computational task it is used for.&lt;/p&gt;&lt;p&gt;The interview follows the parts of a model: the model itself, its computational tasks and formulas, the research problems it addresses, and the publications about it. A formula is described in words here; for its notation and quantities, use the catalog &lt;em&gt;MaRDMO: Questionnaire for Mathematical Models&lt;/em&gt;. Each part can be taken from the MaRDI Portal or &lt;a href="https://www.wikidata.org/" target="_blank"&gt;Wikidata&lt;/a&gt;, or described anew. A finished documentation is checked and exported to the MaRDI Portal in one step.&lt;/p&gt;&lt;p&gt;All information follows the FAIR principles: it makes your models &lt;strong&gt;findable, accessible, interoperable and reusable&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin" target="_blank"&gt;MaRDMO&lt;/a&gt; is developed in Task Area 4 of the &lt;a href="https://www.mardi4nfdi.de/" target="_blank"&gt;Mathematical Research Data Initiative (MaRDI)&lt;/a&gt; to help researchers of all disciplines document their mathematical research data.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;This interview documents the essentials of mathematical models with selected parts of the &lt;a href="https://mardi4nfdi.github.io/MathModDB/" target="_blank"&gt;MathModDB ontology&lt;/a&gt;, so that they can be found and reused on the &lt;a href="https://portal.mardi4nfdi.de/" target="_blank"&gt;MaRDI Portal&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can document a model from scratch, or start from one that is already on the MaRDI Portal and add what is missing, for example a research problem it models or a computational task it is used for.&lt;/p&gt;&lt;p&gt;The interview follows the parts of a model: the model itself, its computational tasks and formulas, the research problems it addresses, and the publications about it. A formula is described in words here; for its notation and quantities, use the catalog &lt;em&gt;MaRDMO: Questionnaire for Mathematical Models&lt;/em&gt;. Each part can be taken from the MaRDI Portal or &lt;a href="https://www.wikidata.org/" target="_blank"&gt;Wikidata&lt;/a&gt;, or described anew. A finished documentation is checked and exported to the MaRDI Portal in one step.&lt;/p&gt;&lt;p&gt;All information follows the FAIR principles: it makes your models &lt;strong&gt;findable, accessible, interoperable and reusable&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin" target="_blank"&gt;MaRDMO&lt;/a&gt; is developed by the &lt;a href="https://www.mardi4nfdi.de/" target="_blank"&gt;Mathematical Research Data Initiative (MaRDI)&lt;/a&gt; to help researchers of all disciplines document their mathematical research data.&lt;/p&gt;</help>
 		<verbose_name lang="en"/>
 		<title lang="de">Willkommen zum Basis-MathModDB-Interview</title>
 		<short_title lang="de">Einführung</short_title>
-		<help lang="de">&lt;p&gt;Dieses Interview dokumentiert das Wesentliche mathematischer Modelle mit ausgewählten Teilen der &lt;a href="https://mardi4nfdi.github.io/MathModDB/" target="_blank"&gt;MathModDB-Ontologie&lt;/a&gt;, damit sie im &lt;a href="https://portal.mardi4nfdi.de/" target="_blank"&gt;MaRDI Portal&lt;/a&gt; gefunden und wiederverwendet werden können.&lt;/p&gt;&lt;p&gt;Sie können ein Modell von Grund auf dokumentieren oder von einem ausgehen, das schon im MaRDI Portal ist, und ergänzen, was fehlt, zum Beispiel ein Forschungsproblem, das es modelliert, oder eine Berechnungsaufgabe, für die es verwendet wird.&lt;/p&gt;&lt;p&gt;Das Interview folgt den Teilen eines Modells: dem Modell selbst, seinen Berechnungsaufgaben und Formeln, den Forschungsproblemen, die es behandelt, und den Publikationen darüber. Eine Formel wird hier in Worten beschrieben; für ihre Notation und Quantitäten verwenden Sie den Katalog &lt;em&gt;MaRDMO: Fragenkatalog für mathematische Modelle&lt;/em&gt;. Jeder Teil kann aus dem MaRDI Portal oder &lt;a href="https://www.wikidata.org/" target="_blank"&gt;Wikidata&lt;/a&gt; übernommen oder neu beschrieben werden. Eine fertige Dokumentation wird in einem Schritt geprüft und in das MaRDI Portal exportiert.&lt;/p&gt;&lt;p&gt;Alle Angaben folgen den FAIR-Prinzipien: Ihre Modelle werden &lt;strong&gt;auffindbar, zugänglich, interoperabel und wiederverwendbar&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin" target="_blank"&gt;MaRDMO&lt;/a&gt; wird in der Task Area 4 der &lt;a href="https://www.mardi4nfdi.de/" target="_blank"&gt;Mathematical Research Data Initiative (MaRDI)&lt;/a&gt; entwickelt, um Forschende aller Disziplinen bei der Dokumentation ihrer mathematischen Forschungsdaten zu unterstützen.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Dieses Interview dokumentiert das Wesentliche mathematischer Modelle mit ausgewählten Teilen der &lt;a href="https://mardi4nfdi.github.io/MathModDB/" target="_blank"&gt;MathModDB-Ontologie&lt;/a&gt;, damit sie im &lt;a href="https://portal.mardi4nfdi.de/" target="_blank"&gt;MaRDI Portal&lt;/a&gt; gefunden und wiederverwendet werden können.&lt;/p&gt;&lt;p&gt;Sie können ein Modell von Grund auf dokumentieren oder von einem ausgehen, das schon im MaRDI Portal ist, und ergänzen, was fehlt, zum Beispiel ein Forschungsproblem, das es modelliert, oder eine Berechnungsaufgabe, für die es verwendet wird.&lt;/p&gt;&lt;p&gt;Das Interview folgt den Teilen eines Modells: dem Modell selbst, seinen Berechnungsaufgaben und Formeln, den Forschungsproblemen, die es behandelt, und den Publikationen darüber. Eine Formel wird hier in Worten beschrieben; für ihre Notation und Quantitäten verwenden Sie den Katalog &lt;em&gt;MaRDMO: Fragenkatalog für mathematische Modelle&lt;/em&gt;. Jeder Teil kann aus dem MaRDI Portal oder &lt;a href="https://www.wikidata.org/" target="_blank"&gt;Wikidata&lt;/a&gt; übernommen oder neu beschrieben werden. Eine fertige Dokumentation wird in einem Schritt geprüft und in das MaRDI Portal exportiert.&lt;/p&gt;&lt;p&gt;Alle Angaben folgen den FAIR-Prinzipien: Ihre Modelle werden &lt;strong&gt;auffindbar, zugänglich, interoperabel und wiederverwendbar&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin" target="_blank"&gt;MaRDMO&lt;/a&gt; wird von der &lt;a href="https://www.mardi4nfdi.de/" target="_blank"&gt;Mathematical Research Data Initiative (MaRDI)&lt;/a&gt; entwickelt, um Forschende aller Disziplinen bei der Dokumentation ihrer mathematischen Forschungsdaten zu unterstützen.&lt;/p&gt;</help>
 		<verbose_name lang="de"/>
 		<questionsets/>
 		<questions/>
@@ -102,10 +102,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to formulas</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Add the formulas of the model and the role each one has in it.&lt;/summary&gt;&lt;p&gt;A formula is an assumption of the model or part of it, without a specific role or with one (boundary condition, governing equation, analytical solution, …). ↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Add the formulas of the model and the role each one has in it.&lt;/summary&gt;&lt;p&gt;A formula is an assumption of the model or part of it, without a specific role or with one (boundary condition, governing equation, analytical solution, …).&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu Formeln</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Fügen Sie die Formeln des Modells hinzu und die Rolle, die jede darin hat.&lt;/summary&gt;&lt;p&gt;Eine Formel ist eine Annahme des Modells oder ein Teil davon, ohne bestimmte Rolle oder mit einer (Randbedingung, Grundgleichung, analytische Lösung, …). ↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Fügen Sie die Formeln des Modells hinzu und die Rolle, die jede darin hat.&lt;/summary&gt;&lt;p&gt;Eine Formel ist eine Annahme des Modells oder ein Teil davon, ohne bestimmte Rolle oder mit einer (Randbedingung, Grundgleichung, analytische Lösung, …).&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -150,11 +150,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/formulation-relatant"/>
 		<is_collection>True</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;If a formula is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;If a formula is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
 		<text lang="en">...a formula.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;p&gt;Gibt es eine Formel weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Wird eine Formel nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
 		<text lang="de">...eine Formel.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
@@ -179,11 +179,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/name"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;A new name changes the mathematical model's name everywhere it is related.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;A new name changes the mathematical model's name everywhere in the project.&lt;/p&gt;</help>
 		<text lang="en">Name of the mathematical model</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen des mathematischen Modells überall, wo es verknüpft ist.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen des mathematischen Modells überall im Projekt.&lt;/p&gt;</help>
 		<text lang="de">Name des mathematischen Modells</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -262,11 +262,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/problem-relatant"/>
 		<is_collection>True</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;If a research problem is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;If a research problem is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
 		<text lang="en">Research problems modelled by the mathematical model</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add research problem</verbose_name>
-		<help lang="de">&lt;p&gt;Gibt es ein Forschungsproblem weder im MaRDI Portal noch in Wikidata, tippen Sie seinen Namen ein, wählen ihn aus und geben seine Kurzbeschreibung auf seiner Seite an.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Wird ein Forschungsproblem nicht gefunden, tippen Sie seinen Namen ein, wählen ihn aus und geben seine Kurzbeschreibung auf seiner Seite an.&lt;/p&gt;</help>
 		<text lang="de">Forschungsprobleme, die das mathematische Modell modelliert</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Forschungsproblem hinzufügen</verbose_name>
@@ -291,11 +291,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/task-relatant"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;p&gt;If a computational task is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;If a computational task is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
 		<text lang="en">Computational tasks that use the mathematical model</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add computational task</verbose_name>
-		<help lang="de">&lt;p&gt;Gibt es eine Berechnungsaufgabe weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Wird eine Berechnungsaufgabe nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
 		<text lang="de">Berechnungsaufgaben, die das mathematische Modell verwenden</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Berechnungsaufgabe hinzufügen</verbose_name>
@@ -320,10 +320,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to other mathematical models</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Relate the model to other models: the models it approximates, contains, discretizes, linearizes, specializes or is otherwise related to.&lt;/summary&gt;&lt;p&gt;↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;p&gt;Relate the model to other models: the models it approximates, contains, discretizes, linearizes, specializes or is otherwise related to.&lt;/p&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu anderen mathematischen Modellen</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Verknüpfen Sie das Modell mit anderen Modellen: mit den Modellen, die es approximiert, enthält, diskretisiert, linearisiert, spezialisiert oder mit denen es anders zusammenhängt.&lt;/summary&gt;&lt;p&gt;↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;p&gt;Verknüpfen Sie das Modell mit anderen Modellen: mit den Modellen, die es approximiert, enthält, diskretisiert, linearisiert, spezialisiert oder mit denen es anders zusammenhängt.&lt;/p&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -398,11 +398,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/model-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all models of this row. If different models need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all models of this row. If different models need different assumptions, give each its own row. If an assumption is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Modelle dieser Zeile. Brauchen verschiedene Modelle verschiedene Annahmen, geben Sie jedem eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Modelle dieser Zeile. Brauchen verschiedene Modelle verschiedene Annahmen, geben Sie jedem eine eigene Zeile. Wird eine Annahme nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
@@ -432,11 +432,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model/id"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;If it is neither on the MaRDI Portal nor on Wikidata, choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing mathematical model as a template, select it and, once its information has been added, choose &lt;em&gt;new item&lt;/em&gt;: the information stays, the reference to the source is removed. Then give the new mathematical model its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Not found? Choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing mathematical model as a template: select it, wait until its information is filled in, then switch to &lt;em&gt;new item&lt;/em&gt;. The information stays, only the link to the source is removed. Then give the new mathematical model its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Select the mathematical model</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Gibt es das mathematische Modell weder im MaRDI Portal noch in Wikidata, wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um ein bestehendes mathematisches Modell als Vorlage zu verwenden, wählen Sie es aus und wählen Sie, sobald seine Angaben übernommen sind, &lt;em&gt;new item&lt;/em&gt;: Die Angaben bleiben, der Bezug zur Quelle wird entfernt. Geben Sie dem neuen Modell dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Nicht gefunden? Wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um ein bestehendes mathematisches Modell als Vorlage zu verwenden: Wählen Sie es aus, warten Sie, bis seine Angaben übernommen sind, und wechseln Sie dann zu &lt;em&gt;new item&lt;/em&gt;. Die Angaben bleiben, nur der Bezug zur Quelle wird entfernt. Geben Sie dem neuen Modell dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Wählen Sie das mathematische Modell aus</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -506,10 +506,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to formulas</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Add the formulas of the task and the role each one has in it.&lt;/summary&gt;&lt;p&gt;A formula is an assumption of the task or part of it, without a specific role or with one (boundary condition, governing equation, analytical solution, …). ↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Add the formulas of the task and the role each one has in it.&lt;/summary&gt;&lt;p&gt;A formula is an assumption of the task or part of it, without a specific role or with one (boundary condition, governing equation, analytical solution, …).&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu Formeln</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Fügen Sie die Formeln der Aufgabe hinzu und die Rolle, die jede darin hat.&lt;/summary&gt;&lt;p&gt;Eine Formel ist eine Annahme der Aufgabe oder ein Teil davon, ohne bestimmte Rolle oder mit einer (Randbedingung, Grundgleichung, analytische Lösung, …). ↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Fügen Sie die Formeln der Aufgabe hinzu und die Rolle, die jede darin hat.&lt;/summary&gt;&lt;p&gt;Eine Formel ist eine Annahme der Aufgabe oder ein Teil davon, ohne bestimmte Rolle oder mit einer (Randbedingung, Grundgleichung, analytische Lösung, …).&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -554,11 +554,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/task/formulation-relatant"/>
 		<is_collection>True</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;If a formula is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;If a formula is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;</help>
 		<text lang="en">...a formula.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;p&gt;Gibt es eine Formel weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Wird eine Formel nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;</help>
 		<text lang="de">...eine Formel.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
@@ -583,11 +583,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/task/name"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;A new name changes the computational task's name everywhere it is related.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;A new name changes the computational task's name everywhere in the project.&lt;/p&gt;</help>
 		<text lang="en">Name of the computational task</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen der Berechnungsaufgabe überall, wo sie verknüpft ist.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen der Berechnungsaufgabe überall im Projekt.&lt;/p&gt;</help>
 		<text lang="de">Name der Berechnungsaufgabe</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -666,10 +666,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to other computational tasks</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Relate the task to other tasks: the tasks it approximates, contains, discretizes, linearizes, specializes or is otherwise related to.&lt;/summary&gt;&lt;p&gt;↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;p&gt;Relate the task to other tasks: the tasks it approximates, contains, discretizes, linearizes, specializes or is otherwise related to.&lt;/p&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu anderen Berechnungsaufgaben</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Verknüpfen Sie die Aufgabe mit anderen Aufgaben: mit den Aufgaben, die sie approximiert, enthält, diskretisiert, linearisiert, spezialisiert oder mit denen sie anders zusammenhängt.&lt;/summary&gt;&lt;p&gt;↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;p&gt;Verknüpfen Sie die Aufgabe mit anderen Aufgaben: mit den Aufgaben, die sie approximiert, enthält, diskretisiert, linearisiert, spezialisiert oder mit denen sie anders zusammenhängt.&lt;/p&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -744,11 +744,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/task/task-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all tasks of this row. If different tasks need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all tasks of this row. If different tasks need different assumptions, give each its own row. If an assumption is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Aufgaben dieser Zeile. Brauchen verschiedene Aufgaben verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Aufgaben dieser Zeile. Brauchen verschiedene Aufgaben verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Wird eine Annahme nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
@@ -778,11 +778,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/task/id"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;If it is neither on the MaRDI Portal nor on Wikidata, choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing computational task as a template, select it and, once its information has been added, choose &lt;em&gt;new item&lt;/em&gt;: the information stays, the reference to the source is removed. Then give the new computational task its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Not found? Choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing computational task as a template: select it, wait until its information is filled in, then switch to &lt;em&gt;new item&lt;/em&gt;. The information stays, only the link to the source is removed. Then give the new computational task its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Select the computational task</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Gibt es sie weder im MaRDI Portal noch in Wikidata, wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um eine bestehende Berechnungsaufgabe als Vorlage zu verwenden, wählen Sie sie aus und wählen Sie, sobald ihre Angaben übernommen sind, &lt;em&gt;new item&lt;/em&gt;: Die Angaben bleiben, der Bezug zur Quelle wird entfernt. Geben Sie der neuen Berechnungsaufgabe dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Nicht gefunden? Wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um eine bestehende Berechnungsaufgabe als Vorlage zu verwenden: Wählen Sie sie aus, warten Sie, bis ihre Angaben übernommen sind, und wechseln Sie dann zu &lt;em&gt;new item&lt;/em&gt;. Die Angaben bleiben, nur der Bezug zur Quelle wird entfernt. Geben Sie der neuen Berechnungsaufgabe dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Wählen Sie die Berechnungsaufgabe aus</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -851,11 +851,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/name"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;A new name changes the formula's name everywhere it is related.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;A new name changes the formula's name everywhere in the project.&lt;/p&gt;</help>
 		<text lang="en">Name of the formula</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen der Formel überall, wo sie verknüpft ist.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen der Formel überall im Projekt.&lt;/p&gt;</help>
 		<text lang="de">Name der Formel</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -963,10 +963,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to other formulas</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Relate the formula to other formulas: its parts and the formulas it is derived from or turned into.&lt;/summary&gt;&lt;p&gt;Parts are assumptions, contained formulas and conditions. The other relations say how two formulas are connected: one approximates, discretizes, linearizes, nondimensionalizes or specializes the other, is its weak formulation, or is similar to it. ↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Relate the formula to other formulas: its parts and the formulas it is derived from or turned into.&lt;/summary&gt;&lt;p&gt;Parts are assumptions, contained formulas and conditions. The other relations say how two formulas are connected: one approximates, discretizes, linearizes, nondimensionalizes or specializes the other, is its weak formulation, or is similar to it.&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu anderen Formeln</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Verknüpfen Sie die Formel mit anderen Formeln: mit ihren Teilen und mit den Formeln, aus denen sie hervorgeht oder in die sie überführt wird.&lt;/summary&gt;&lt;p&gt;Teile sind Annahmen, enthaltene Formeln und Bedingungen. Die anderen Relationen sagen, wie zwei Formeln zusammenhängen: Eine approximiert, diskretisiert, linearisiert, entdimensionalisiert oder spezialisiert die andere, ist ihre schwache Formulierung oder ist ihr ähnlich. ↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Verknüpfen Sie die Formel mit anderen Formeln: mit ihren Teilen und mit den Formeln, aus denen sie hervorgeht oder in die sie überführt wird.&lt;/summary&gt;&lt;p&gt;Teile sind Annahmen, enthaltene Formeln und Bedingungen. Die anderen Relationen sagen, wie zwei Formeln zusammenhängen: Eine approximiert, diskretisiert, linearisiert, entdimensionalisiert oder spezialisiert die andere, ist ihre schwache Formulierung oder ist ihr ähnlich.&lt;/p&gt;&lt;/details&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -982,7 +982,7 @@
 		<dc:comment/>
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/formulation-relation"/>
 		<is_collection>False</is_collection>
-		<is_optional>False</is_optional>
+		<is_optional>True</is_optional>
 		<help lang="en"/>
 		<text lang="en">The formula...</text>
 		<default_text lang="en"/>
@@ -1011,7 +1011,7 @@
 		<dc:comment/>
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/formulation-relatant"/>
 		<is_collection>True</is_collection>
-		<is_optional>False</is_optional>
+		<is_optional>True</is_optional>
 		<help lang="en">&lt;p&gt;Only formulas of the MaRDI Portal and of this documentation: add a new formula as a tab of its own first.&lt;/p&gt;</help>
 		<text lang="en">...another formula.</text>
 		<default_text lang="en"/>
@@ -1041,11 +1041,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/formulation-assumption"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all formulas of this row. If different formulas need different assumptions, give each its own row. If an assumption is neither on the MaRDI Portal nor on Wikidata, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Required for an approximation, optional for a specialization.&lt;/summary&gt;&lt;p&gt;For an approximation, the assumption under which it holds, e.g. the limit or the neglected term (v ≪ c); for a specialization, the restriction, e.g. ∂D/∂c = 0. The assumptions apply to all formulas of this row. If different formulas need different assumptions, give each its own row. If an assumption is not found, type its name, select it, and enter its short description on its page.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Assumption under which the relation holds.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en">Add formula</verbose_name>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Formeln dieser Zeile. Brauchen verschiedene Formeln verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Gibt es eine Annahme weder im MaRDI Portal noch in Wikidata, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Erforderlich für eine Approximation, optional für eine Spezialisierung.&lt;/summary&gt;&lt;p&gt;Bei einer Approximation die Annahme, unter der sie gilt, z. B. der Grenzfall oder der vernachlässigte Term (v ≪ c); bei einer Spezialisierung die Einschränkung, z. B. ∂D/∂c = 0. Die Annahmen gelten für alle Formeln dieser Zeile. Brauchen verschiedene Formeln verschiedene Annahmen, geben Sie jeder eine eigene Zeile. Wird eine Annahme nicht gefunden, tippen Sie ihren Namen ein, wählen ihn aus und geben ihre Kurzbeschreibung auf ihrer Seite an.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Annahme, unter der die Beziehung gilt.</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de">Formel hinzufügen</verbose_name>
@@ -1075,11 +1075,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/formulation/id"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;If it is neither on the MaRDI Portal nor on Wikidata, choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing formula as a template, select it and, once its information has been added, choose &lt;em&gt;new item&lt;/em&gt;: the information stays, the reference to the source is removed. Then give the new formula its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Not found? Choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing formula as a template: select it, wait until its information is filled in, then switch to &lt;em&gt;new item&lt;/em&gt;. The information stays, only the link to the source is removed. Then give the new formula its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Select the formula</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Gibt es sie weder im MaRDI Portal noch in Wikidata, wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um eine bestehende Formel als Vorlage zu verwenden, wählen Sie sie aus und wählen Sie, sobald ihre Angaben übernommen sind, &lt;em&gt;new item&lt;/em&gt;: Die Angaben bleiben, der Bezug zur Quelle wird entfernt. Geben Sie der neuen Formel dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Nicht gefunden? Wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um eine bestehende Formel als Vorlage zu verwenden: Wählen Sie sie aus, warten Sie, bis ihre Angaben übernommen sind, und wechseln Sie dann zu &lt;em&gt;new item&lt;/em&gt;. Die Angaben bleiben, nur der Bezug zur Quelle wird entfernt. Geben Sie der neuen Formel dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Wählen Sie die Formel aus</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -1146,11 +1146,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/problem/name"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;p&gt;A new name changes the research problem's name everywhere it is related.&lt;/p&gt;</help>
+		<help lang="en">&lt;p&gt;A new name changes the research problem's name everywhere in the project.&lt;/p&gt;</help>
 		<text lang="en">Name of the research problem</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen des Forschungsproblems überall, wo es verknüpft ist.&lt;/p&gt;</help>
+		<help lang="de">&lt;p&gt;Ein neuer Name ändert den Namen des Forschungsproblems überall im Projekt.&lt;/p&gt;</help>
 		<text lang="de">Name des Forschungsproblems</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -1200,10 +1200,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to other research problems</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Relate the problem to other problems: the problems it specializes, that specialize it, or that are similar to it.&lt;/summary&gt;&lt;p&gt;↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;p&gt;Relate the problem to other problems: the problems it specializes, that specialize it, or that are similar to it.&lt;/p&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu anderen Forschungsproblemen</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Verknüpfen Sie das Problem mit anderen Problemen: mit den Problemen, die es spezialisiert, die es spezialisieren oder die ihm ähnlich sind.&lt;/summary&gt;&lt;p&gt;↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;p&gt;Verknüpfen Sie das Problem mit anderen Problemen: mit den Problemen, die es spezialisiert, die es spezialisieren oder die ihm ähnlich sind.&lt;/p&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
@@ -1277,11 +1277,11 @@
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/problem/id"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;If it is neither on the MaRDI Portal nor on Wikidata, choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing research problem as a template, select it and, once its information has been added, choose &lt;em&gt;new item&lt;/em&gt;: the information stays, the reference to the source is removed. Then give the new research problem its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Not found? Choose &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;To use an existing research problem as a template: select it, wait until its information is filled in, then switch to &lt;em&gt;new item&lt;/em&gt;. The information stays, only the link to the source is removed. Then give the new research problem its own name and short description.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">Select the research problem</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Gibt es das Forschungsproblem weder im MaRDI Portal noch in Wikidata, wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um ein bestehendes Forschungsproblem als Vorlage zu verwenden, wählen Sie es aus und wählen Sie, sobald seine Angaben übernommen sind, &lt;em&gt;new item&lt;/em&gt;: Die Angaben bleiben, der Bezug zur Quelle wird entfernt. Geben Sie dem neuen Forschungsproblem dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Nicht gefunden? Wählen Sie &lt;em&gt;new item&lt;/em&gt;.&lt;/summary&gt;&lt;p&gt;Um ein bestehendes Forschungsproblem als Vorlage zu verwenden: Wählen Sie es aus, warten Sie, bis seine Angaben übernommen sind, und wechseln Sie dann zu &lt;em&gt;new item&lt;/em&gt;. Die Angaben bleiben, nur der Bezug zur Quelle wird entfernt. Geben Sie dem neuen Forschungsproblem dann einen eigenen Namen und eine eigene Kurzbeschreibung.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">Wählen Sie das Forschungsproblem aus</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -1340,10 +1340,10 @@
 		<attribute/>
 		<is_collection>True</is_collection>
 		<title lang="en">Relations to the documented items</title>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Say what the publication does with the items of this documentation: it documents, invents, studies, surveys or uses them.&lt;/summary&gt;&lt;p&gt;↗ next to a relation opens its definition on the MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;p&gt;Say what the publication does with the items of this documentation: it documents, invents, studies, surveys or uses them.&lt;/p&gt;</help>
 		<verbose_name lang="en">Add relation</verbose_name>
 		<title lang="de">Beziehungen zu den dokumentierten Einträgen</title>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Geben Sie an, was die Publikation mit den Einträgen dieser Dokumentation macht: Sie dokumentiert, erfindet, untersucht, gibt einen Überblick über sie oder verwendet sie.&lt;/summary&gt;&lt;p&gt;↗ neben einer Relation öffnet ihre Definition im MaRDI Portal.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;p&gt;Geben Sie an, was die Publikation mit den Einträgen dieser Dokumentation macht: Sie dokumentiert, erfindet, untersucht, gibt einen Überblick über sie oder verwendet sie.&lt;/p&gt;</help>
 		<verbose_name lang="de">Beziehung hinzufügen</verbose_name>
 		<questionsets/>
 		<questions>
