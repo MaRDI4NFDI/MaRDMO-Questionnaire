@@ -1,6 +1,13 @@
 # MaRDMO-Questionnaire
 
-This repository contains the questionnaire for the [MaRDMO-Export-Plugin](https://github.com/MarcoReidelbach/MaRDMO-Export-Plugin) developed within Task Area 4 "Interdisciplinary Mathematics" of the [Mathematical Research Data Initiative](https://www.mardi4nfdi.de/about/mission) (MaRDI). 
+<p align="center">
+  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/actions/workflows/checks.yml?query=branch%3Amain"><img alt="Checks" src="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/actions/workflows/checks.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
+  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin"><img alt="MaRDMO plugin" src="https://img.shields.io/pypi/v/MaRDMO?label=MaRDMO%20plugin"></a>
+  <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/blob/main/LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
+</p>
+
+This repository contains the questionnaire for the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) developed within Task Area 4 "Interdisciplinary Mathematics" of the [Mathematical Research Data Initiative](https://www.mardi4nfdi.de/about/mission) (MaRDI). 
 
 ## Structure of the MaRDMO-Questionnaire directory
 
@@ -23,7 +30,7 @@ This repository contains the questionnaire for the [MaRDMO-Export-Plugin](https:
 
 ## Usage of MaRDMO-Questionaire
 
-Check out the [MaRDI-Export-Plugin](https://github.com/MarcoReidelbach/MaRDMO-Export-Plugin) for further information.  
+Check out the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) for further information.  
 
 ## Checks
 
