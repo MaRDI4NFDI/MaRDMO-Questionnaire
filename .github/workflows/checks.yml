@@ -1,0 +1,203 @@
+name: Checks
+
+# The catalog files on every push and pull request: the files themselves
+# (ci/check_catalog.py), and the MaRDMO plugin's tests with them.
+on:
+  push:
+  pull_request:
+    # main, or an integration branch (named by its version, e.g. 0.8.0)
+    branches: [main, '[0-9]+.[0-9]+.[0-9]+']
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  catalog:
+    name: Catalog files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the questionnaire
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      # The widget types of the latest RDMO release
+      - name: Install RDMO
+        run: |
+          python -m pip install --upgrade pip
+          pip install rdmo
+
+      - name: Check the catalog files
+        run: python ci/check_catalog.py catalog
+
+      # The citation metadata Zenodo takes the authors of a release from
+      - name: Check CITATION.cff
+        run: |
+          pip install cffconvert
+          cffconvert --validate
+
+      # ci/series.json and the README name the same series (MaRDMO-Plugin#294)
+      - name: Check the series
+        run: python ci/check_series.py
+
+  plugin:
+    # A fixed name, so the check can be required in the ruleset
+    name: MaRDMO tests
+    needs: plugin-branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the questionnaire
+        uses: actions/checkout@v7
+        with:
+          path: questionnaire
+
+      - name: Check out MaRDMO (${{ needs.plugin-branch.outputs.ref }})
+        uses: actions/checkout@v7
+        with:
+          repository: MaRDI4NFDI/MaRDMO-Plugin
+          ref: ${{ needs.plugin-branch.outputs.ref }}
+          path: plugin
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      # This MaRDMO works with this questionnaire's series ([tool.mardmo] of its pyproject.toml)
+      - name: Check the series of MaRDMO
+        run: python questionnaire/ci/check_series.py plugin
+
+      - name: Install RDMO and MaRDMO with the test tools
+        working-directory: plugin
+        run: |
+          python -m pip install --upgrade pip
+          pip install "rdmo==2.5.2"
+          pip install -e ".[test]"
+
+      # Imports the catalogs into RDMO; the answers of the MaRDI Portal and
+      # Wikidata are recorded, nothing is requested
+      - name: Tests
+        working-directory: plugin
+        env:
+          QUESTIONNAIRE: ${{ github.workspace }}/questionnaire/catalog
+        run: pytest
+
+  # The plugin branch with the same name as this branch, else the one of
+  # the integration branch (e.g. 0.8.0) this commit is based on, else main;
+  # as the plugin's tests find the questionnaire.  Instead of main, the plugin
+  # integration branch of the MaRDMO series in ci/series.json while main is
+  # still of another series (a new questionnaire series is released before
+  # MaRDMO's).  Delete the integration branches in both repositories after
+  # their release.
+  plugin-branch:
+    name: Find the plugin branch
+    runs-on: ubuntu-latest
+    outputs:
+      ref: ${{ steps.plugin.outputs.ref }}
+    steps:
+      # The history, to find the integration branch this commit is based on
+      - name: Check out the questionnaire
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Find the plugin branch
+        id: plugin
+        run: |
+          plugin=https://github.com/MaRDI4NFDI/MaRDMO-Plugin
+          branch="${{ github.head_ref || github.ref_name }}"
+          ref=main
+          if git ls-remote --exit-code --heads "$plugin" "$branch" > /dev/null; then
+            ref="$branch"
+          else
+            for integration in $(git for-each-ref --format='%(refname:lstrip=3)' refs/remotes/origin \
+                                 | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$'); do
+              if git merge-base --is-ancestor "origin/$integration" HEAD \
+                 && git ls-remote --exit-code --heads "$plugin" "$integration" > /dev/null; then
+                ref="$integration"
+              fi
+            done
+          fi
+          if [ "$ref" = main ]; then
+            series=$(python3 -c "import json; print(json.load(open('ci/series.json'))['mardmo'])" 2>/dev/null || true)
+            main=$(curl -fsSL https://raw.githubusercontent.com/MaRDI4NFDI/MaRDMO-Plugin/main/MaRDMO/__init__.py \
+                   | sed -nE "s/^__version__ = '([0-9]+\.[0-9]+)\.[0-9]+'.*/\1/p")
+            if [ -n "$series" ] && [ "$main" != "$series" ]; then
+              integration=$(git ls-remote --heads "$plugin" | sed -nE "s|.*refs/heads/(${series//./\\.}\.[0-9]+)$|\1|p" | sort -V | tail -1)
+              if [ -n "$integration" ]; then
+                echo "MaRDMO main is $main, this questionnaire is for MaRDMO $series: the integration branch $integration"
+                ref="$integration"
+              fi
+            fi
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+
+  # After a merge into main: the MaRDMO releases of the series in ci/series.json
+  # (MaRDMO-Plugin#294), each with this questionnaire
+  plugin-releases:
+    name: MaRDMO releases of the series
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      tags: ${{ steps.releases.outputs.tags }}
+    steps:
+      - name: Check out the questionnaire
+        uses: actions/checkout@v7
+
+      - name: Find the releases
+        id: releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          series=$(python3 -c "import json; print(json.load(open('ci/series.json'))['mardmo'])")
+          tags=$(gh api --paginate repos/MaRDI4NFDI/MaRDMO-Plugin/releases \
+                 --jq ".[] | select(.draft | not) | select(.prerelease | not) | .tag_name" \
+                 | grep -E "^v${series//./\\.}\.[0-9]+$" | sort -V \
+                 | python3 -c "import json, sys; print(json.dumps(sys.stdin.read().split()))")
+          echo "MaRDMO $series: $tags"
+          echo "tags=$tags" >> "$GITHUB_OUTPUT"
+
+  plugin-release:
+    name: MaRDMO ${{ matrix.tag }}
+    needs: plugin-releases
+    if: needs.plugin-releases.outputs.tags != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: ${{ fromJSON(needs.plugin-releases.outputs.tags) }}
+    steps:
+      - name: Check out the questionnaire
+        uses: actions/checkout@v7
+        with:
+          path: questionnaire
+
+      - name: Check out MaRDMO ${{ matrix.tag }}
+        uses: actions/checkout@v7
+        with:
+          repository: MaRDI4NFDI/MaRDMO-Plugin
+          ref: ${{ matrix.tag }}
+          path: plugin
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      - name: Install RDMO and MaRDMO with the test tools
+        working-directory: plugin
+        run: |
+          python -m pip install --upgrade pip
+          pip install "rdmo==2.5.2"
+          pip install -e ".[test]"
+
+      - name: Tests
+        working-directory: plugin
+        env:
+          QUESTIONNAIRE: ${{ github.workspace }}/questionnaire/catalog
+        run: pytest
+
