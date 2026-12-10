@@ -7,7 +7,7 @@
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/blob/main/LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
 </p>
 
-This repository contains the questionnaire for the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) developed within Task Area 4 "Interdisciplinary Mathematics" of the [Mathematical Research Data Initiative](https://www.mardi4nfdi.de/about/mission) (MaRDI). 
+This repository contains the questionnaire for the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) developed by the [Mathematical Research Data Initiative](https://www.mardi4nfdi.de/about/mission) (MaRDI). 
 
 ## Structure of the MaRDMO-Questionnaire directory
 
