@@ -8,6 +8,10 @@ on:
     # main, or an integration branch (named by its version, e.g. 0.8.0)
     branches: [main, '[0-9]+.[0-9]+.[0-9]+']
 
+# Read only: the checks change nothing in the repository
+permissions:
+  contents: read
+
 concurrency:
   group: checks-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -107,9 +111,13 @@ jobs:
 
       - name: Find the plugin branch
         id: plugin
+        # Branch names come from whoever opens a pull request: into the script
+        # only through the environment, never as ${{ }} in its text
+        env:
+          BRANCH: ${{ github.head_ref || github.ref_name }}
         run: |
           plugin=https://github.com/MaRDI4NFDI/MaRDMO-Plugin
-          branch="${{ github.head_ref || github.ref_name }}"
+          branch="$BRANCH"
           ref=main
           if git ls-remote --exit-code --heads "$plugin" "$branch" > /dev/null; then
             ref="$branch"

@@ -5,6 +5,7 @@
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Plugin"><img alt="MaRDMO plugin" src="https://img.shields.io/pypi/v/MaRDMO?label=MaRDMO%20plugin"></a>
   <a href="https://github.com/MaRDI4NFDI/MaRDMO-Questionnaire/blob/main/LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/MaRDI4NFDI/MaRDMO-Questionnaire"></a>
+  <a href="https://fair-software.eu"><img alt="fair-software.eu" src="https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellow"></a>
 </p>
 
 This repository contains the questionnaire for the [MaRDMO-Plugin](https://github.com/MaRDI4NFDI/MaRDMO-Plugin) developed by the [Mathematical Research Data Initiative](https://www.mardi4nfdi.de/about/mission) (MaRDI). 
