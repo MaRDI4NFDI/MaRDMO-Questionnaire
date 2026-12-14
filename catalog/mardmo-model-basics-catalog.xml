@@ -11,7 +11,7 @@
 		<help lang="de">&lt;p&gt;Dokumentiert das Wesentliche mathematischer Modelle mit ausgewählten Teilen der MathModDB-Ontologie: das Modell, seine Berechnungsaufgaben, Formeln (in Worten beschrieben), Forschungsprobleme und Publikationen, übernommen aus dem MaRDI Portal oder Wikidata oder neu beschrieben, und exportiert sie in das MaRDI Portal. Den FAIR-Prinzipien folgend macht er Modelle auffindbar, zugänglich, interoperabel und wiederverwendbar. Für eine detaillierte Dokumentation verwenden Sie den Katalog &lt;em&gt;MaRDMO: Fragenkatalog für mathematische Modelle&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;Das Video &lt;a href="https://www.youtube.com/watch?v=UmbBNUZJ994&amp;list=PLgoPZ7uPWbo-jqDXzx4fSm_4JyAYEMPjn"&gt;MaRDMO Model Documentation&lt;/a&gt; zeigt eine Dokumentation mit dem vollständigen Katalog und ihren Export.&lt;/p&gt;</help>
 		<sections>
 			<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/model-documentation-basics" order="1"/>
-			<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication-model" order="2"/>
+			<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication-model-basics" order="2"/>
 		</sections>
 	</catalog>
 	<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/model-documentation-basics">
@@ -1299,21 +1299,21 @@
 		</optionsets>
 		<conditions/>
 	</question>
-	<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication-model">
+	<section dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication-model-basics">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
-		<uri_path>mardmo/publication-model</uri_path>
+		<uri_path>mardmo/publication-model-basics</uri_path>
 		<dc:comment/>
 		<title lang="en">References</title>
 		<short_title lang="en">References</short_title>
 		<title lang="de">Referenzen</title>
 		<short_title lang="de">Referenzen</short_title>
 		<pages>
-			<page dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication/citation-and-relation-model" order="0"/>
+			<page dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication/citation-and-relation-model-basics" order="0"/>
 		</pages>
 	</section>
-	<page dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication/citation-and-relation-model">
+	<page dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/publication/citation-and-relation-model-basics">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
-		<uri_path>mardmo/publication/citation-and-relation-model</uri_path>
+		<uri_path>mardmo/publication/citation-and-relation-model-basics</uri_path>
 		<dc:comment/>
 		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/publication"/>
 		<is_collection>True</is_collection>
