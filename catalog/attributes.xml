@@ -385,6 +385,13 @@
 		<dc:comment>What MaRDMO loaded from the MaRDI Portal for a page (its baseline, as JSON), written by MaRDMO only; no question asks for it (MaRDMO 0.8.1, #350).</dc:comment>
 		<parent/>
 	</attribute>
+	<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/mardmo-provenance">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<key>mardmo-provenance</key>
+		<path>mardmo-provenance</path>
+		<dc:comment>Where the imported answers of a page come from (its provenance, as JSON), written by MaRDMO only; no question asks for it (MaRDMO 0.9.0, #359).</dc:comment>
+		<parent/>
+	</attribute>
 	<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/model">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
 		<key>model</key>
