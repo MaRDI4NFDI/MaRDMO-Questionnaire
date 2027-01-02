@@ -1789,14 +1789,23 @@
 		<view_text lang="de"/>
 		<additional_input/>
 	</option>
-	<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference">
+	<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference-quantity-kind">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
-		<uri_path>quantity-reference</uri_path>
+		<uri_path>quantity-reference-quantity-kind</uri_path>
 		<dc:comment/>
 		<provider_key/>
 		<options>
 			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/mathmoddb/qudt-quantitykind-id" order="1"/>
-			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/mathmoddb/qudt-constant-id" order="2"/>
+		</options>
+		<conditions/>
+	</optionset>
+	<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference-quantity">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<uri_path>quantity-reference-quantity</uri_path>
+		<dc:comment/>
+		<provider_key/>
+		<options>
+			<option dc:uri="https://rdmo.mardi4nfdi.de/terms/options/mathmoddb/qudt-constant-id" order="1"/>
 		</options>
 		<conditions/>
 	</optionset>
