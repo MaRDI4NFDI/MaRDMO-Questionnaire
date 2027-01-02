@@ -1484,10 +1484,11 @@
 		<questions>
 			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/name" order="0"/>
 			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/description" order="1"/>
-			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/alias" order="4"/>
-			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/long-description" order="5"/>
-			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/properties" order="6"/>
-			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference" order="3"/>
+			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/alias" order="5"/>
+			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/long-description" order="6"/>
+			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/properties" order="7"/>
+			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference-quantity-kind" order="3"/>
+			<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference-quantity" order="4"/>
 		</questions>
 		<conditions/>
 	</questionset>
@@ -1750,18 +1751,18 @@
 		</optionsets>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference">
+	<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference-quantity-kind">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
-		<uri_path>mardmo/quantity/information/reference</uri_path>
+		<uri_path>mardmo/quantity/information/reference-quantity-kind</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/quantity/reference"/>
+		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/quantity/reference-quantity-kind"/>
 		<is_collection>True</is_collection>
 		<is_optional>True</is_optional>
-		<help lang="en">&lt;details&gt;&lt;summary&gt;Optional: the QUDT ID of a quantity kind or of a constant.&lt;/summary&gt;&lt;p&gt;For a quantity kind its QUDT quantity kind ID, the last part of its QUDT address: &lt;code&gt;Velocity&lt;/code&gt; from &lt;code&gt;qudt.org/vocab/quantitykind/Velocity&lt;/code&gt;. For a constant its QUDT constant ID: &lt;code&gt;SpeedOfLight_Vacuum&lt;/code&gt; from &lt;code&gt;qudt.org/vocab/constant/SpeedOfLight_Vacuum&lt;/code&gt;. Other quantities have none.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Optional: the QUDT ID of the quantity kind.&lt;/summary&gt;&lt;p&gt;The QUDT quantity kind ID is the last part of the QUDT address of the quantity kind: &lt;code&gt;Velocity&lt;/code&gt; from &lt;code&gt;qudt.org/vocab/quantitykind/Velocity&lt;/code&gt;.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="en">QUDT ID</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">&lt;details&gt;&lt;summary&gt;Optional: die QUDT-ID einer Quantitätsart oder einer Konstante.&lt;/summary&gt;&lt;p&gt;Für eine Quantitätsart ihre QUDT-Quantitätsart-ID, der letzte Teil ihrer QUDT-Adresse: &lt;code&gt;Velocity&lt;/code&gt; aus &lt;code&gt;qudt.org/vocab/quantitykind/Velocity&lt;/code&gt;. Für eine Konstante ihre QUDT-Konstanten-ID: &lt;code&gt;SpeedOfLight_Vacuum&lt;/code&gt; aus &lt;code&gt;qudt.org/vocab/constant/SpeedOfLight_Vacuum&lt;/code&gt;. Andere Quantitäten haben keine.&lt;/p&gt;&lt;/details&gt;</help>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Optional: die QUDT-ID der Quantitätsart.&lt;/summary&gt;&lt;p&gt;Die QUDT-Quantitätsart-ID ist der letzte Teil der QUDT-Adresse der Quantitätsart: &lt;code&gt;Velocity&lt;/code&gt; aus &lt;code&gt;qudt.org/vocab/quantitykind/Velocity&lt;/code&gt;.&lt;/p&gt;&lt;/details&gt;</help>
 		<text lang="de">QUDT-ID</text>
 		<default_text lang="de"/>
 		<verbose_name lang="de"/>
@@ -1775,9 +1776,42 @@
 		<unit/>
 		<width/>
 		<optionsets>
-			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference"/>
+			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference-quantity-kind"/>
 		</optionsets>
-		<conditions/>
+		<conditions>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/quantity-is-quantity-kind"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/information/reference-quantity">
+		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
+		<uri_path>mardmo/quantity/information/reference-quantity</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmo.mardi4nfdi.de/terms/domain/quantity/reference-quantity"/>
+		<is_collection>True</is_collection>
+		<is_optional>True</is_optional>
+		<help lang="en">&lt;details&gt;&lt;summary&gt;Optional: the QUDT ID of a constant.&lt;/summary&gt;&lt;p&gt;If the quantity is a constant, its QUDT constant ID is the last part of its QUDT address: &lt;code&gt;SpeedOfLight_Vacuum&lt;/code&gt; from &lt;code&gt;qudt.org/vocab/constant/SpeedOfLight_Vacuum&lt;/code&gt;. Other quantities have none.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="en">QUDT ID</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">&lt;details&gt;&lt;summary&gt;Optional: die QUDT-ID einer Konstante.&lt;/summary&gt;&lt;p&gt;Ist die Quantität eine Konstante, ist ihre QUDT-Konstanten-ID der letzte Teil ihrer QUDT-Adresse: &lt;code&gt;SpeedOfLight_Vacuum&lt;/code&gt; aus &lt;code&gt;qudt.org/vocab/constant/SpeedOfLight_Vacuum&lt;/code&gt;. Andere Quantitäten haben keine.&lt;/p&gt;&lt;/details&gt;</help>
+		<text lang="de">QUDT-ID</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>checkbox</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets>
+			<optionset dc:uri="https://rdmo.mardi4nfdi.de/terms/options/quantity-reference-quantity"/>
+		</optionsets>
+		<conditions>
+			<condition dc:uri="https://rdmo.mardi4nfdi.de/terms/conditions/quantity-is-quantity"/>
+		</conditions>
 	</question>
 	<questionset dc:uri="https://rdmo.mardi4nfdi.de/terms/questions/mardmo/quantity/quantity-to-quantity">
 		<uri_prefix>https://rdmo.mardi4nfdi.de/terms</uri_prefix>
